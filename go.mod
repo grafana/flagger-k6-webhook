@@ -10,7 +10,7 @@ require (
 	github.com/prometheus/client_golang v1.25.0
 	github.com/prometheus/common v0.74.0
 	github.com/sirupsen/logrus v1.10.2
-	github.com/slack-go/slack v0.30.1
+	github.com/slack-go/slack v0.36.0
 	github.com/stretchr/testify v1.12.1
 	github.com/urfave/cli/v3 v3.16.0
 	k8s.io/api v0.38.0
