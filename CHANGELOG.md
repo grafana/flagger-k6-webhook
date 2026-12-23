@@ -1,5 +1,38 @@
 # Changelog
 
+## [0.5.11](https://github.com/grafana/flagger-k6-webhook/compare/v0.5.10...v0.5.11) (2026-12-23)
+
+
+### 🐛 Bug Fixes
+
+* **deps:** update k8s to v0.37.4 ([#578](https://github.com/grafana/flagger-k6-webhook/issues/578)) ([942772c](https://github.com/grafana/flagger-k6-webhook/commit/942772c97cff52d0cafd5611ee23cf9ffa0da0be))
+* **deps:** update k8s to v0.38.0 ([#632](https://github.com/grafana/flagger-k6-webhook/issues/632)) ([454d1ac](https://github.com/grafana/flagger-k6-webhook/commit/454d1acf38fff517cf737a7ab6ea9480ba5554ec))
+* **deps:** update module github.com/prometheus/common to v0.74.0 ([#605](https://github.com/grafana/flagger-k6-webhook/issues/605)) ([d41207f](https://github.com/grafana/flagger-k6-webhook/commit/d41207f4978913d1c78ffe890bebcfeab400efc6))
+* **deps:** update module github.com/slack-go/slack to v0.36.0 ([#603](https://github.com/grafana/flagger-k6-webhook/issues/603)) ([83fc68c](https://github.com/grafana/flagger-k6-webhook/commit/83fc68c863f3e70a7ab2a47164733dc0174199ca))
+* **deps:** update module github.com/urfave/cli/v3 to v3.15.0 ([#627](https://github.com/grafana/flagger-k6-webhook/issues/627)) ([ae13c9f](https://github.com/grafana/flagger-k6-webhook/commit/ae13c9fdb4b87111bc177588d3848ce5e0c97e3f))
+* **deps:** update module github.com/urfave/cli/v3 to v3.15.1 ([#628](https://github.com/grafana/flagger-k6-webhook/issues/628)) ([fc109a4](https://github.com/grafana/flagger-k6-webhook/commit/fc109a4c7a3c2305ddcd96856dd29a85ecca9bb1))
+* **deps:** update module github.com/urfave/cli/v3 to v3.15.2 ([#629](https://github.com/grafana/flagger-k6-webhook/issues/629)) ([d4635f0](https://github.com/grafana/flagger-k6-webhook/commit/d4635f01d2690913e8282a706161e198bdae4081))
+* **deps:** update module github.com/urfave/cli/v3 to v3.16.0 ([#634](https://github.com/grafana/flagger-k6-webhook/issues/634)) ([e0b8559](https://github.com/grafana/flagger-k6-webhook/commit/e0b85592cba37a82ba04db158df28a1f01753c42))
+* **security/unknown/:** update go toolchain directive to v1.27.5 [security] ([#623](https://github.com/grafana/flagger-k6-webhook/issues/623)) ([6f77399](https://github.com/grafana/flagger-k6-webhook/commit/6f77399fd8ce78fd3c70b457803b164799ac1390))
+* **security/unknown/:** update module golang.org/x/net to v0.64.0 [security] ([#624](https://github.com/grafana/flagger-k6-webhook/issues/624)) ([580a9d1](https://github.com/grafana/flagger-k6-webhook/commit/580a9d1b62f0e183cb8cab0df40d6ac97b5eb263))
+
+
+### 🔧 Miscellaneous Chores
+
+* **deps:** update actions/setup-go action to v7.1.0 ([#618](https://github.com/grafana/flagger-k6-webhook/issues/618)) ([bf25a5d](https://github.com/grafana/flagger-k6-webhook/commit/bf25a5d97308c775875b29c6bd358a8a781ea2f9))
+* **deps:** update alpine docker tag to v3.25 ([#620](https://github.com/grafana/flagger-k6-webhook/issues/620)) ([252fdbf](https://github.com/grafana/flagger-k6-webhook/commit/252fdbf8507e454a861d58eb841f8f99213eb986))
+* **deps:** update alpine:3.25 docker digest to deacde4 ([#631](https://github.com/grafana/flagger-k6-webhook/issues/631)) ([64dd52c](https://github.com/grafana/flagger-k6-webhook/commit/64dd52c20d10befecb477562f646e6c155ad9106))
+* **deps:** update docker/login-action action to v4.8.0 ([#611](https://github.com/grafana/flagger-k6-webhook/issues/611)) ([04c660e](https://github.com/grafana/flagger-k6-webhook/commit/04c660ec53843402e5180b58d8f5520f0d3b3a30))
+* **deps:** update golang docker tag to v1.27.5 [security] ([#621](https://github.com/grafana/flagger-k6-webhook/issues/621)) ([536897a](https://github.com/grafana/flagger-k6-webhook/commit/536897a6b3c6cf0e0ff9c4a25e788559989a3609))
+* **deps:** update golang:1.27.5-alpine docker digest to 116c17d [security] ([#625](https://github.com/grafana/flagger-k6-webhook/issues/625)) ([870eff3](https://github.com/grafana/flagger-k6-webhook/commit/870eff3d00bbc844c03d357c733f1e420786207c))
+* **deps:** update golang:1.27.5-alpine docker digest to 373193b [security] ([#622](https://github.com/grafana/flagger-k6-webhook/issues/622)) ([6acb0c2](https://github.com/grafana/flagger-k6-webhook/commit/6acb0c229ff584efe47e411d78713aca44258aaa))
+* **deps:** update golang:1.27.5-alpine docker digest to 8a75a68 ([#633](https://github.com/grafana/flagger-k6-webhook/issues/633)) ([abc2e49](https://github.com/grafana/flagger-k6-webhook/commit/abc2e493a1130134d8b4b7e12e0b0888d059dfd3))
+* **deps:** update googleapis/release-please-action action to v5.0.4 ([#626](https://github.com/grafana/flagger-k6-webhook/issues/626)) ([2af3df3](https://github.com/grafana/flagger-k6-webhook/commit/2af3df3932a271d8529e5a4571eafb737831ece2))
+* **deps:** update grafana/shared-workflows/create-github-app-token action to v1.0 ([#566](https://github.com/grafana/flagger-k6-webhook/issues/566)) ([1356676](https://github.com/grafana/flagger-k6-webhook/commit/13566766d5d42df035e78f31beedaac171129329))
+* **deps:** update helm/chart-releaser-action action to v1.9.0 ([#614](https://github.com/grafana/flagger-k6-webhook/issues/614)) ([88283c3](https://github.com/grafana/flagger-k6-webhook/commit/88283c34e78468f870eac3d5b0adc679ad4aa1f3))
+* **deps:** update peter-evans/create-pull-request action to v8.1.3 ([#615](https://github.com/grafana/flagger-k6-webhook/issues/615)) ([72806a5](https://github.com/grafana/flagger-k6-webhook/commit/72806a5fc47806f8ae5519f9cf5d5cd31a8f49c5))
+* **deps:** update peter-evans/create-pull-request action to v8.1.4 ([#630](https://github.com/grafana/flagger-k6-webhook/issues/630)) ([851a7bb](https://github.com/grafana/flagger-k6-webhook/commit/851a7bbd0f9e283040a37567354cc9b686fb5369))
+
 ## [0.5.10](https://github.com/grafana/flagger-k6-webhook/compare/v0.5.9...v0.5.10) (2026-11-24)
 
 
